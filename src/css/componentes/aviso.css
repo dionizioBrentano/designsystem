@@ -1,0 +1,39 @@
+/* Aviso (S15a-10): a cor fica na borda; o texto usa sempre o papel "texto", com contraste conferido. */
+.ds-aviso {
+  padding: var(--espaco-3) var(--espaco-4);
+  margin-bottom: var(--espaco-4);
+  border: 1px solid var(--cor-borda);
+  border-left-width: var(--espaco-2);
+  border-radius: var(--raio-2);
+  background: var(--cor-superficie);
+}
+
+.ds-aviso--informacao,
+.ds-aviso--sucesso {
+  border-left-color: var(--cor-primaria);
+}
+
+.ds-aviso--atencao {
+  border-left-color: var(--cor-destaque);
+}
+
+.ds-aviso--erro {
+  border-color: var(--cor-erro);
+}
+
+.ds-aviso__titulo {
+  margin: 0;
+  font-weight: 700;
+}
+
+.ds-aviso--erro .ds-aviso__titulo {
+  color: var(--cor-erro);
+}
+
+.ds-aviso__texto {
+  margin-top: var(--espaco-1);
+}
+
+.ds-aviso__acao {
+  margin-top: var(--espaco-3);
+}

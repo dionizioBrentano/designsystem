@@ -1,0 +1,53 @@
+/* Botão (S15a-09): alvo de toque de 44px; cada chamada tem cor diferente (PROJETO.md do enfaci.com.br, item 6.3). */
+.ds-botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaco-2);
+  min-height: var(--alvo-toque);
+  padding: var(--espaco-2) var(--espaco-5);
+  border: 2px solid transparent;
+  border-radius: var(--raio-2);
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.ds-botao--primaria {
+  background: var(--cor-primaria);
+  color: var(--cor-sobre-primaria);
+}
+
+.ds-botao--secundaria {
+  background: var(--cor-superficie);
+  border-color: var(--cor-borda);
+  color: var(--cor-texto);
+}
+
+.ds-botao--destaque {
+  background: var(--cor-fundo);
+  border-color: var(--cor-destaque);
+  color: var(--cor-texto);
+}
+
+.ds-botao--largura-total {
+  width: 100%;
+}
+
+.ds-botao:hover {
+  box-shadow: var(--sombra-1);
+}
+
+.ds-botao:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+  box-shadow: none;
+}
+
+@media (min-width: 768px) {
+  .ds-botao--largura-total {
+    width: auto;
+  }
+}

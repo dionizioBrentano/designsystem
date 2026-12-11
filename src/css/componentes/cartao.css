@@ -1,0 +1,18 @@
+/* Cartao (S15a-10). */
+.ds-cartao {
+  padding: var(--espaco-4);
+  margin-bottom: var(--espaco-4);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-2);
+  background: var(--cor-superficie);
+}
+
+.ds-cartao__titulo {
+  font-size: var(--texto-3);
+}
+
+@media (min-width: 768px) {
+  .ds-cartao {
+    padding: var(--espaco-5);
+  }
+}

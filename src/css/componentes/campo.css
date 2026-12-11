@@ -1,0 +1,40 @@
+/* Campo e Selecao (S15a-09): rótulo acima, controle de 44px, dica e erro abaixo. */
+.ds-campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-1);
+  margin-bottom: var(--espaco-4);
+}
+
+.ds-campo__rotulo {
+  font-weight: 600;
+}
+
+.ds-campo__controle {
+  min-height: var(--alvo-toque);
+  width: 100%;
+  padding: var(--espaco-2) var(--espaco-3);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-1);
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  font: inherit;
+}
+
+.ds-campo__dica {
+  margin: 0;
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-1);
+}
+
+.ds-campo__erro {
+  margin: 0;
+  color: var(--cor-erro);
+  font-size: var(--texto-1);
+  font-weight: 600;
+}
+
+.ds-campo--erro .ds-campo__controle {
+  border-color: var(--cor-erro);
+  border-width: 2px;
+}

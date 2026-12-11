@@ -1,0 +1,38 @@
+{
+  "name": "designsystem",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Design system sem marca dos frontends do Posto de Enfermagem: tokens, gerador e componentes React.",
+  "type": "module",
+  "exports": {
+    "./tokens": "./src/tokens/index.ts",
+    "./css/escalas.css": "./src/css/escalas.css",
+    "./css/base.css": "./src/css/base.css",
+    "./identidade": "./src/identidade/index.ts",
+    "./componentes": "./src/componentes/index.ts",
+    "./css/componentes.css": "./src/css/componentes.css",
+    "./navegacao": "./src/navegacao/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "tipos": "tsc --noEmit",
+    "testes": "node --test \"src/**/*.test.ts\""
+  },
+  "peerDependencies": {
+    "react": "^19.2.6"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.12.3",
+    "@types/react": "^19.2.14",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.6.0",
+    "react": "^19.2.6",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.59.2"
+  }
+}

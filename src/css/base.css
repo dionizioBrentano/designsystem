@@ -1,0 +1,54 @@
+/*
+ * Base mínima, mobile first: o estilo é o do celular e telas maiores só acrescentam, com min-width. Usa só papéis e
+ * escalas; os valores de cor e as fontes (--fonte-texto, --fonte-titulo) vêm da identidade visual do frontend.
+ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: var(--fonte-texto);
+  font-size: var(--texto-2);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-titulo);
+  line-height: 1.2;
+  margin: 0 0 var(--espaco-4);
+}
+
+h1 {
+  font-size: var(--texto-4);
+}
+
+h2 {
+  font-size: var(--texto-3);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
+/* Texto só para o leitor de tela. */
+.ds-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

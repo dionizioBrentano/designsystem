@@ -1,0 +1,37 @@
+/* Opcao (S15a-09): a linha inteira aceita o toque, com pelo menos 44px de altura. */
+.ds-opcao {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espaco-3);
+  min-height: var(--alvo-toque);
+  padding: var(--espaco-2) var(--espaco-3);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-2);
+  background: var(--cor-fundo);
+  cursor: pointer;
+}
+
+.ds-opcao:has(.ds-opcao__controle:checked) {
+  border-color: var(--cor-primaria);
+  border-width: 2px;
+  background: var(--cor-superficie);
+}
+
+.ds-opcao__controle {
+  width: var(--espaco-5);
+  height: var(--espaco-5);
+  margin: var(--espaco-1) 0 0;
+  accent-color: var(--cor-primaria);
+  flex-shrink: 0;
+}
+
+.ds-opcao__texto {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-1);
+}
+
+.ds-opcao__descricao {
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-1);
+}

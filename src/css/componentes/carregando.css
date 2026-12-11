@@ -1,0 +1,29 @@
+/* Carregando (S15a-10). */
+.ds-carregando {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-3);
+  padding: var(--espaco-4);
+  color: var(--cor-texto-suave);
+}
+
+.ds-carregando__indicador {
+  width: var(--espaco-5);
+  height: var(--espaco-5);
+  border: 3px solid var(--cor-borda);
+  border-top-color: var(--cor-primaria);
+  border-radius: 50%;
+  animation: ds-girar 0.8s linear infinite;
+}
+
+@keyframes ds-girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-carregando__indicador {
+    animation: none;
+  }
+}

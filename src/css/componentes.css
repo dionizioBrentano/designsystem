@@ -1,0 +1,10 @@
+/* Todos os componentes; o frontend importa este arquivo uma vez, depois de escalas.css e base.css. */
+@import './componentes/botao.css';
+@import './componentes/campo.css';
+@import './componentes/opcao.css';
+@import './componentes/cartao.css';
+@import './componentes/aviso.css';
+@import './componentes/carregando.css';
+@import './componentes/valor-estrelas.css';
+@import './componentes/navegacao.css';
+@import './componentes/hero-trilha.css';

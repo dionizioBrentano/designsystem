@@ -1,0 +1,57 @@
+/* Valor e Estrelas (S15a-10). */
+.ds-valor {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ds-valor--total {
+  font-size: var(--texto-3);
+  font-weight: 700;
+}
+
+.ds-estrelas {
+  display: inline-flex;
+  gap: var(--espaco-1);
+  font-size: var(--texto-3);
+}
+
+.ds-estrelas__cheia {
+  color: var(--cor-destaque);
+}
+
+.ds-estrelas__vazia {
+  color: var(--cor-borda);
+}
+
+.ds-escolher-estrelas {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-2);
+  margin: 0 0 var(--espaco-4);
+  padding: 0;
+  border: 0;
+}
+
+.ds-escolher-estrelas__legenda {
+  margin-bottom: var(--espaco-2);
+  font-weight: 600;
+}
+
+.ds-escolher-estrelas__opcao {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-3);
+  min-height: var(--alvo-toque);
+  padding: 0 var(--espaco-3);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-2);
+  color: var(--cor-destaque);
+  font-size: var(--texto-3);
+  cursor: pointer;
+}
+
+.ds-escolher-estrelas__opcao:has(input:checked) {
+  border-color: var(--cor-primaria);
+  border-width: 2px;
+  background: var(--cor-superficie);
+}
