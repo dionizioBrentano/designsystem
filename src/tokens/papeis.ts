@@ -11,6 +11,7 @@ export const PAPEIS_COR = [
   'primaria',
   'sobre-primaria',
   'destaque',
+  'acento',
   'erro',
 ] as const
 

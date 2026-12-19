@@ -14,6 +14,7 @@ const valida = {
     primaria: '#0b5cad',
     'sobre-primaria': '#ffffff',
     destaque: '#8a4b00',
+    acento: '#ffd54f',
     erro: '#b00020',
   },
   fontes: { texto: 'Arial, sans-serif', titulo: 'Georgia, serif' },
@@ -28,7 +29,7 @@ test('gera as variáveis de cada papel e das fontes', () => {
   assert.match(css, /--cor-fundo: #ffffff;/)
   assert.match(css, /--cor-sobre-primaria: #ffffff;/)
   assert.match(css, /--fonte-titulo: Georgia, serif;/)
-  assert.equal(css.match(/--cor-/g)?.length, 9)
+  assert.equal(css.match(/--cor-/g)?.length, 10)
 })
 
 test('lista todos os problemas de uma vez', () => {

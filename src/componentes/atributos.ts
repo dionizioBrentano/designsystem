@@ -1,7 +1,7 @@
 /**
  * Regras de classe e de acessibilidade dos componentes, separadas do JSX para serem testadas pelo Node.
  */
-export type VarianteBotao = 'primaria' | 'secundaria' | 'destaque'
+export type VarianteBotao = 'primaria' | 'secundaria' | 'destaque' | 'acento'
 
 export interface OpcoesBotao {
   variante?: VarianteBotao

@@ -143,3 +143,136 @@
     padding-right: var(--espaco-6);
   }
 }
+
+/* BarraTopo: faixa acima do cabeçalho, na cor primária; rola com a página, o cabeçalho fica fixo. */
+.ds-barra-topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 var(--espaco-3);
+  padding: 0 var(--espaco-4);
+  background: var(--cor-primaria);
+  color: var(--cor-sobre-primaria);
+  font-size: var(--texto-1);
+}
+
+.ds-barra-topo__contato,
+.ds-barra-topo__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-2);
+  min-height: var(--alvo-toque);
+  color: var(--cor-sobre-primaria);
+  text-decoration: none;
+}
+
+.ds-barra-topo__contato:hover,
+.ds-barra-topo__link:hover {
+  text-decoration: underline;
+}
+
+.ds-barra-topo__icone {
+  display: inline-flex;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.ds-barra-topo__icone svg {
+  width: 100%;
+  height: 100%;
+}
+
+.ds-barra-topo__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 var(--espaco-4);
+}
+
+.ds-barra-topo__link--destaque {
+  min-height: auto;
+  margin: var(--espaco-1) 0;
+  padding: var(--espaco-1) var(--espaco-3);
+  border-radius: var(--raio-3);
+  background: var(--cor-sobre-primaria);
+  color: var(--cor-primaria);
+  font-weight: 700;
+}
+
+.ds-barra-topo__link--destaque:hover {
+  text-decoration: none;
+  box-shadow: var(--sombra-1);
+}
+
+/* No celular tudo centralizado; a partir de 768px, contato à esquerda e links à direita, na mesma linha. */
+@media (min-width: 768px) {
+  .ds-barra-topo {
+    justify-content: space-between;
+  }
+}
+
+/* Rodapé: responsável técnico (item 6.28). */
+.ds-rodape__responsavel {
+  margin: 0 0 var(--espaco-4);
+  color: var(--cor-texto-suave);
+}
+
+/*
+ * Menu no desktop (item 6.27): o mesmo MenuContexto do celular fica sempre aberto no cabeçalho, sem o botão Menu, e o
+ * Entrar vai para a barra de topo. No celular, valem Entrar e Menu no cabeçalho, como antes.
+ */
+.ds-cabecalho__menu-aberto,
+.ds-barra-topo__acao {
+  display: none;
+}
+
+/* Na barra de topo, a ação sobre a cor primária: contorno claro, sem repetir o fundo da barra. */
+.ds-barra-topo__acao .ds-botao {
+  min-height: auto;
+  margin: var(--espaco-1) 0;
+  padding: var(--espaco-1) var(--espaco-4);
+  border: 1px solid var(--cor-sobre-primaria);
+  background: transparent;
+  color: var(--cor-sobre-primaria);
+}
+
+@media (min-width: 992px) {
+  .ds-cabecalho__menu-aberto {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    min-width: 0;
+  }
+
+  .ds-barra-topo__acao {
+    display: flex;
+  }
+
+  .ds-cabecalho--menu-aberto .ds-cabecalho__acoes,
+  .ds-cabecalho--menu-aberto .ds-cabecalho__painel {
+    display: none;
+  }
+
+  /* As listas do MenuContexto (trilha, ramo em foco, outros ramos) em linha, na altura do cabeçalho. */
+  .ds-cabecalho__menu-aberto .ds-menu,
+  .ds-cabecalho__menu-aberto .ds-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 var(--espaco-1);
+  }
+
+  .ds-cabecalho__menu-aberto .ds-menu ul {
+    margin: 0;
+  }
+
+  .ds-cabecalho__menu-aberto .ds-menu__outros {
+    margin-left: var(--espaco-3);
+    padding-top: 0;
+    padding-left: var(--espaco-3);
+    border-top: 0;
+    border-left: 1px solid var(--cor-borda);
+  }
+}

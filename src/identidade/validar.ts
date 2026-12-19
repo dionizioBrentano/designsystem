@@ -5,7 +5,10 @@ import type { IdentidadeVisual } from './tipos.ts'
 const PADRAO_COR = /^#(?:[0-9a-f]{3}|[0-9a-f]{6})$/i
 const PADRAO_FONTE = /^[\p{L}\p{N} ,'"-]+$/u
 
-/** Pares que precisam de leitura confortável: texto 4,5:1 e destaque (foco e realce) 3:1, como pede a WCAG 2.2 AA. */
+/**
+ * Pares que precisam de leitura confortável, como pede a WCAG 2.2 AA: texto 4,5:1; destaque (foco e realce) 3:1; acento
+ * sobre a primária 3:1, porque só é usado em texto grande e em negrito (ex.: a chamada 2 do hero).
+ */
 const PARES_CONTRASTE: ReadonlyArray<[PapelCor, PapelCor, number]> = [
   ['texto', 'fundo', 4.5],
   ['texto', 'superficie', 4.5],
@@ -14,6 +17,7 @@ const PARES_CONTRASTE: ReadonlyArray<[PapelCor, PapelCor, number]> = [
   ['sobre-primaria', 'primaria', 4.5],
   ['erro', 'fundo', 4.5],
   ['destaque', 'fundo', 3],
+  ['acento', 'primaria', 3],
 ]
 
 /**

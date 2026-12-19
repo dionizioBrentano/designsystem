@@ -32,6 +32,13 @@
   color: var(--cor-texto);
 }
 
+.ds-botao--acento {
+  background: var(--cor-primaria);
+  color: var(--cor-acento);
+  font-size: var(--texto-3);
+  font-weight: 700;
+}
+
 .ds-botao--largura-total {
   width: 100%;
 }

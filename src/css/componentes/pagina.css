@@ -1,0 +1,69 @@
+/*
+ * ModeloPagina: divisões da página. Celular: menu › hero › trilha › conteúdo. Desktop (992px): hero › menu › trilha ›
+ * conteúdo, com o hero ocupando a tela menos a barra de topo e o menu, para o menu ficar na borda de baixo da janela.
+ * Ao rolar, o menu prende no topo e a trilha logo abaixo dele.
+ */
+:root {
+  --altura-barra-topo: var(--alvo-toque);
+}
+
+.ds-pagina {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.ds-pagina__menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  order: 1;
+}
+
+.ds-pagina__menu .ds-cabecalho {
+  position: static;
+}
+
+.ds-pagina__hero {
+  order: 2;
+}
+
+.ds-pagina__trilha {
+  position: sticky;
+  top: calc(var(--altura-cabecalho) + 1px);
+  z-index: 9;
+  order: 3;
+  background: var(--cor-fundo);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.ds-pagina__conteudo {
+  flex: 1;
+  order: 4;
+}
+
+.ds-pagina__contexto {
+  order: 5;
+}
+
+@media (min-width: 992px) {
+  .ds-pagina__hero {
+    order: 1;
+  }
+
+  .ds-pagina__menu {
+    order: 2;
+  }
+
+  .ds-pagina__hero > .ds-hero {
+    display: flex;
+    align-items: center;
+    height: calc(100dvh - var(--altura-barra-topo) - var(--altura-cabecalho) - 1px);
+    min-height: 20rem;
+  }
+}
+
+/* Âncoras (ex.: #contratar) param abaixo do menu e da trilha presos no topo, sem ficar escondidas atrás deles. */
+.ds-pagina__conteudo [id] {
+  scroll-margin-top: calc(var(--altura-cabecalho) + 3.5rem);
+}

@@ -82,14 +82,17 @@ Em TypeScript (`designsystem/tokens`): `PAPEIS_COR`, `variavelCor`, `ESCALAS`, `
 
 Todos aceitam `Link` (ex.: o Link do Next); sem ele, usam `<a>`.
 - `Cabecalho`: 56px; no celular só logotipo, `acao` e o botão Menu; o painel do menu mostra a assinatura; Esc fecha.
-  `menu` recebe a função que fecha o painel. É componente de cliente (`'use client'`).
+  `menu` recebe a função que fecha o painel. Com `menuAbertoNoDesktop`, a partir de 992px o mesmo `menu` fica sempre
+  aberto no cabeçalho, sem a `acao` e sem o botão Menu (a ação vai para a barra de topo). É componente de cliente
+  (`'use client'`).
 - `MenuContexto`: `arvore` (`NoMenu`: `titulo`, `href`, `filhos`) e `hrefAtual`; mostra a trilha, o ramo em foco e os
   outros ramos (`contextoMenu`). O frontend converte o menu da API para `NoMenu`.
 - `Trilha`: `itens` (`titulo`, `href`); o último é a página atual. Com `origem`, publica o BreadcrumbList do
   schema.org para os buscadores.
-- `Hero`: `titulo`, `descricao`, `imagem`, `chamada1` (borda de destaque) e `chamada2` (primária); chamadas opcionais,
+- `BarraTopo`: `contato` protegido, `links` (um pode ter `destaque`) e `acao`, que só aparece a partir de 992px.
+- `Hero`: `titulo`, `descricao` (opcional), `imagem`, `chamada1` (borda de destaque) e `chamada2` (primária); chamadas opcionais,
   para a página de alerta.
-- `Rodape`: `nome`, `assinatura`, `contatos` e `links`.
+- `Rodape`: `nome`, `assinatura`, `responsavelTecnico`, `contatos` e `links`.
 
 ## Conferência
 
